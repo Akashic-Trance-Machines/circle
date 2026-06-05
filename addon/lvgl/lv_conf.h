@@ -645,7 +645,7 @@
 #define LV_FONT_SOURCE_HAN_SANS_SC_16_CJK   0  /**< 1338 most common CJK radicals */
 
 /** Pixel perfect monospaced fonts */
-#define LV_FONT_UNSCII_8  0
+#define LV_FONT_UNSCII_8  1  /**< 8px pixel-perfect monospaced — use for 1-bit OLED */
 #define LV_FONT_UNSCII_16 0
 
 /** Optionally declare custom fonts here.
@@ -660,7 +660,7 @@
 #define LV_FONT_CUSTOM_DECLARE
 
 /** Always set a default font */
-#define LV_FONT_DEFAULT &lv_font_montserrat_14
+#define LV_FONT_DEFAULT &lv_font_unscii_8
 
 /** Enable handling large font and/or fonts with a lot of characters.
  *  The limit depends on the font size, font face and bpp.
